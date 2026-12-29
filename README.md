@@ -16,12 +16,18 @@
 - Artificial Intelligence & Machine Learning
 - Software Engineering
 
+
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=java,python,r,git,github,vscode,idea" alt="skills" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white" alt="RStudio" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva" />
+</p>
 ## 🔗 Connect with Me
 
 <p align="center">
